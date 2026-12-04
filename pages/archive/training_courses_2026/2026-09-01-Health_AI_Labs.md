@@ -1,7 +1,7 @@
 ---
 title: "Health AI Labs"
 event_type: "CIBB 2026 Lab"
-type: training_courses
+type: training_courses_2026
 state: closed
 description: 1 September 2026 <br> Rome, Italy
 event:

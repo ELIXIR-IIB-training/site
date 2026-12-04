@@ -1,7 +1,7 @@
 ---
 title: "Biological networks: topological analysis and visualization using Cytoscape software"
 event_type: "ELIXIR Training Course"
-type: training_courses
+type: training_courses_2026
 state: closed
 description: 20 May 2026 <br> Fisciano, Italy
 event:

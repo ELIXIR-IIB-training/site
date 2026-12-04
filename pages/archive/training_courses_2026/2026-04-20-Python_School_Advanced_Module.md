@@ -1,6 +1,6 @@
 ---
 title: "School of Python for genomics Massimiliano Orsini. Advanced Module: Applying Machine Learning to Genomics Data"
-type: training_courses
+type: training_courses_2026
 description: 20-24 April 2026 <br> Rome, Italy
 state: closed
 event:
