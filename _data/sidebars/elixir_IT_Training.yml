@@ -4,9 +4,11 @@ subitems:
   - title: Training Courses
     url: /training_courses
     image_url: /assets/img/section-icons/training_courses.svg
-    subitems: 
+    subitems:
+      - title: 2027
+        url: /training_courses    
       - title: 2026
-        url: /training_courses
+        url: /training_courses_2026
       - title: 2025
         url: /training_courses_2025
       - title: 2024
@@ -30,8 +32,10 @@ subitems:
     url: /meetings_workshops
     image_url: /assets/img/section-icons/events.svg
     subitems:
-      - title: 2026
+      - title: 2027
         url: /meetings_workshops
+      - title: 2026
+        url: /meetings_workshops_2026
       - title: 2024
         url: /meetings_workshops_2024
       - title: 2023

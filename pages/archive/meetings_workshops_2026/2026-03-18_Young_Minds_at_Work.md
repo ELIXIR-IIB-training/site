@@ -1,7 +1,7 @@
 ---
 title: "Young Minds at Work: Blending Human Genetics and Bioinformatics"
 event_type: "ELIXIR Meetings and workshops"
-type: meetings_workshops
+type: meetings_workshops_2026
 description: 18-19 March 2026 <br> online
 state: closed
 event:

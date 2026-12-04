@@ -1,7 +1,7 @@
 ---
 title: "HUPO-PSI Spring Meeting 2026"
 event_type: "ELIXIR Meetings and workshops"
-type: meetings_workshops
+type: meetings_workshops_2026
 description: 05-08 May 2026 <br> Roma, Italy
 state: closed
 event:
