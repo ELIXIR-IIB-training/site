@@ -1,78 +1,8 @@
 # If there are no upcoming events this panel is not shown in the homepage
 
-- name: "27th Bologna Winter School"
+- name: "AI-Assisted Backward Design: Innovative, Student-Centered Teaching for Biochemistry Educators"
   eventID: 2026001
-  startDate: 2026-02-12
-  endDate: 2026-02-20
-  description: "[More info here](https://www.biocomp.unibo.it/~school2026/)"
-  location: online
-
-- name: "Young Minds at Work: Blending Human Genetics and Bioinformatics"
-  eventID: 2026004
-  startDate: 2026-03-18
-  endDate: 2026-03-19
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-03-18_Young_Minds_at_Work)"
-  location: online
-  
-- name: "School of Python for genomics Massimiliano Orsini. Advanced Module: Applying Machine Learning to Genomics Data"
-  eventID: 2026006
-  startDate: 2026-04-20
-  endDate: 2026-04-24
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-04-20-Python_School_Advanced_Module)"
-  location: Rome, Italy
-  
-- name: "HUPO-PSI Spring Meeting 2026"
-  eventID: 2026002
-  startDate: 2026-05-05
-  endDate: 2026-05-08
-  description: "[More info here](https://www.psidev.info/hupo-psi-meeting-2026)"
-  location: Rome, Italy
-  
-- name: "Biological networks: topological analysis and visualization using Cytoscape software"
-  eventID: 2026005
-  startDate: 2026-05-20
-  endDate: 2026-05-20
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-05-20-Protein_modelling_and_PPI)"
-  location: Fisciano, Italy
-  
-- name: "EMBO Practical Course on Population Genomics: Background and tools"
-  eventID: 2026003
-  startDate: 2026-06-15
-  endDate: 2026-06-22
-  description: "[More info here](https://meetings.embo.org/event/26-pop-genomics)"
-  location: Torre del Greco, Italy
-  
-- name: "Profiling of microbial communities using targeted and shotgun metagenomics"
-  eventID: 2026007
-  startDate: 2026-06-29
-  endDate: 2026-07-03
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-06-29-Profiling_microbial_communities)"
-  location: Bari, Italy
-
-- name: "Health AI Labs" 
-  eventID: 2026009
-  startDate: 2026-09-01
-  endDate: 2026-09-01 
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-09-01-Health_AI_Labs)"
-  location: Rome, Italy
-
-- name: "Tutorial on Reverse Engineering of Gene Regulatory Networks" 
-  eventID: 2026010
-  startDate: 2026-09-01
-  endDate: 2026-09-01 
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-09-01-Tutorial_Reverse_Engineering_Gene_Regulatory_Networks)"
-  location: Rome, Italy
-
-- name: "Tutorial on Single-Cell Data Analysis" 
-  eventID: 2026011
-  startDate: 2026-09-01
-  endDate: 2026-09-01 
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-09-01-Tutorial_Single_Cell_Data_Analysis)"
-  location: Rome, Italy
-  
-- name: "21st International Conference on Computational Intelligence methods for Bioinformatics and Biostatistics" 
-  eventID: 2026008
-  startDate: 2026-09-02
-  endDate: 2026-09-04 
-  description: "[More info here](https://elixir-iib-training.github.io/site/2026-09-02_CIBB2026)"
+  startDate: 2026-02-04
+  endDate: 2026-02-05
+  description: "[More info here](https://sib-biochemistry.it/services/didattica-assistita-da-ai/)"
   location: Rome, Italy
